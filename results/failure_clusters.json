@@ -1,0 +1,254 @@
+[
+  {
+    "evidence": [
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [],
+          "passed": true,
+          "suite": "visible",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-chunk-50ce085b3a"
+      },
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [
+            "edge_empty"
+          ],
+          "passed": false,
+          "suite": "evaluator",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-chunk-50ce085b3a"
+      },
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [],
+          "passed": true,
+          "suite": "visible",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-chunk-5a0b7d48d0"
+      },
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [
+            "edge_empty"
+          ],
+          "passed": false,
+          "suite": "evaluator",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-chunk-5a0b7d48d0"
+      },
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [],
+          "passed": true,
+          "suite": "visible",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-chunk-f227677edf"
+      },
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [
+            "edge_empty"
+          ],
+          "passed": false,
+          "suite": "evaluator",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-chunk-f227677edf"
+      }
+    ],
+    "hypothesis": "Prompt v0 chưa nhấn mạnh quy tắc biên cho họ chunk: cả 3 bài dev (dev-chunk-50ce085b3a, dev-chunk-5a0b7d48d0, dev-chunk-f227677edf) đều qua test visible nhưng trượt evaluator ở tag edge_empty vì cần từ chối đầu vào rỗng và size <= 0 theo issue.md.",
+    "key": "chunk:edge_empty",
+    "split": "dev",
+    "task_ids": [
+      "dev-chunk-50ce085b3a",
+      "dev-chunk-5a0b7d48d0",
+      "dev-chunk-f227677edf"
+    ]
+  },
+  {
+    "evidence": [
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [],
+          "passed": true,
+          "suite": "visible",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-dedupe-0ca8583033"
+      },
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [
+            "edge_order"
+          ],
+          "passed": false,
+          "suite": "evaluator",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-dedupe-0ca8583033"
+      },
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [],
+          "passed": true,
+          "suite": "visible",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-dedupe-8b4a15e2ea"
+      },
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [
+            "edge_order"
+          ],
+          "passed": false,
+          "suite": "evaluator",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-dedupe-8b4a15e2ea"
+      },
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [],
+          "passed": true,
+          "suite": "visible",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-dedupe-d3da4beb4a"
+      },
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [
+            "edge_order"
+          ],
+          "passed": false,
+          "suite": "evaluator",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-dedupe-d3da4beb4a"
+      }
+    ],
+    "hypothesis": "Prompt v0 chưa hướng dẫn rõ họ dedupe: cả 3 bài dev (dev-dedupe-0ca8583033, dev-dedupe-8b4a15e2ea, dev-dedupe-d3da4beb4a) trượt evaluator ở tag edge_order dù qua test visible vì yêu cầu giữ thứ tự xuất hiện đầu tiên, hỗ trợ phần tử dạng list, đảo ngược và loại sentinel.",
+    "key": "dedupe:edge_order",
+    "split": "dev",
+    "task_ids": [
+      "dev-dedupe-0ca8583033",
+      "dev-dedupe-8b4a15e2ea",
+      "dev-dedupe-d3da4beb4a"
+    ]
+  },
+  {
+    "evidence": [
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [],
+          "passed": true,
+          "suite": "visible",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-moving-average-67f4d2b7bd"
+      },
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [
+            "edge_window"
+          ],
+          "passed": false,
+          "suite": "evaluator",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-moving-average-67f4d2b7bd"
+      },
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [],
+          "passed": true,
+          "suite": "visible",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-moving-average-e03ee8f35c"
+      },
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [
+            "edge_window"
+          ],
+          "passed": false,
+          "suite": "evaluator",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-moving-average-e03ee8f35c"
+      },
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [],
+          "passed": true,
+          "suite": "visible",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-moving-average-fb26dc304b"
+      },
+      {
+        "event": {
+          "attempt": 1,
+          "failed_tags": [
+            "edge_window"
+          ],
+          "passed": false,
+          "suite": "evaluator",
+          "type": "test_result"
+        },
+        "split": "dev",
+        "task_id": "dev-moving-average-fb26dc304b"
+      }
+    ],
+    "hypothesis": "Prompt v0 chưa nêu rõ điều kiện biên cho họ moving_average: cả 3 bài dev (dev-moving-average-67f4d2b7bd, dev-moving-average-e03ee8f35c, dev-moving-average-fb26dc304b) trượt evaluator ở tag edge_window vì cần từ chối window <= 0 và window lớn hơn độ dài input (kể cả input rỗng).",
+    "key": "moving_average:edge_window",
+    "split": "dev",
+    "task_ids": [
+      "dev-moving-average-67f4d2b7bd",
+      "dev-moving-average-e03ee8f35c",
+      "dev-moving-average-fb26dc304b"
+    ]
+  }
+]
